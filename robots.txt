@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bursadakariyer.com/sitemap.xml

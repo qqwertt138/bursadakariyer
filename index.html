@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BursadaKariyer | Bursa İş İlanları - Bursa'da İş Aramanın En Kolay Yolu</title>
+<meta name="description" content="BursadaKariyer ile Bursa iş ilanlarını kolayca bul. Bursa'nın tüm ilçelerinde üretim, lojistik, şoför, depo, tekstil, hizmet ve ofis işleri. Bursa'da iş arama çok yakında burada!">
+<meta name="keywords" content="Bursa iş ilanları, Bursa iş, Bursa'da iş arama, Bursa iş fırsatları, Bursa personel alımı, Bursa kariyer">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b5fff">
+<link rel="canonical" href="https://bursadakariyer.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="BursadaKariyer">
+<meta property="og:title" content="BursadaKariyer | Bursa'da iş aramanın en kolay yolu">
+<meta property="og:description" content="Bursa'daki iş arayanları ve işverenleri tek platformda buluşturuyoruz. Çok yakında!">
+<meta property="og:url" content="https://bursadakariyer.com/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="BursadaKariyer | Bursa İş İlanları">
+<meta name="twitter:description" content="Bursa'da iş aramanın en kolay yolu. Çok yakında!">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"BursadaKariyer","url":"https://bursadakariyer.com/","inLanguage":"tr","description":"Bursa'daki iş arayanları ve işverenleri tek platformda buluşturan iş ilanı platformu."}
+</script>
+<style>
+:root{
+  --blue:#0b5fff; --blue-dark:#0a2a6b; --blue-ink:#0b1f4d; --blue-soft:#eef4ff; --blue-line:#d6e4ff;
+  --white:#fff; --text:#1c2a44; --muted:#5b6b88;
+  --bg:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.6;-webkit-text-size-adjust:100%}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:56px 0 64px;background:linear-gradient(180deg,var(--blue-soft) 0%,#fff 100%)}
+.hero::before{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;border:48px solid var(--blue-line);opacity:.7}
+.hero::after{content:"";position:absolute;right:40px;top:80px;width:120px;height:120px;border-radius:50%;background:var(--blue);opacity:.08}
+.hero .wrap{position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--blue-ink);margin-bottom:44px}
+.brand svg{width:34px;height:34px}
+h1{font-size:clamp(2.8rem,13vw,6rem);line-height:1;letter-spacing:-.04em;font-weight:800;color:var(--blue-ink);animation:rise .7s ease-out both}
+h1 span{color:var(--blue)}
+.slogan{margin-top:20px;font-size:clamp(1.35rem,5vw,2.1rem);font-weight:700;line-height:1.25;color:var(--blue);max-width:18ch;animation:rise .7s .1s ease-out both}
+.lead{margin-top:18px;font-size:1.1rem;color:var(--muted);max-width:46ch;animation:rise .7s .2s ease-out both}
+.soon{display:inline-flex;align-items:center;gap:10px;margin-top:28px;padding:12px 22px;border-radius:999px;background:var(--blue);color:#fff;font-weight:700;font-size:1.05rem;box-shadow:0 8px 24px rgba(11,95,255,.28);animation:rise .7s .3s ease-out both}
+.dot{width:10px;height:10px;border-radius:50%;background:#fff;animation:pulse 1.8s infinite}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
+
+/* Coverage */
+.cover{padding:8px 0 56px}
+.cover-box{display:grid;gap:18px;padding:24px;border:1px solid var(--blue-line);border-radius:20px;background:#fff}
+.cover-box p{font-size:1.05rem;font-weight:600;color:var(--blue-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips li{list-style:none;padding:8px 14px;border-radius:999px;background:var(--blue-soft);color:var(--blue-dark);font-weight:600;font-size:.95rem}
+
+/* Job seekers */
+.seekers{padding:24px 0 64px}
+h2{font-size:clamp(1.6rem,6vw,2.4rem);line-height:1.15;letter-spacing:-.02em;color:var(--blue-ink);margin-bottom:24px}
+.benefits{list-style:none;border-top:1px solid var(--blue-line)}
+.benefits li{display:flex;gap:16px;align-items:center;padding:18px 4px;border-bottom:1px solid var(--blue-line);font-size:1.1rem;font-weight:600}
+.benefits .ic{flex:none;width:46px;height:46px;border-radius:14px;background:var(--blue-soft);display:grid;place-items:center;font-size:1.4rem}
+
+/* Employers */
+.employers{background:var(--blue-dark);color:#fff;padding:64px 0;position:relative;overflow:hidden}
+.employers::before{content:"";position:absolute;left:-90px;bottom:-90px;width:280px;height:280px;border-radius:50%;border:36px solid rgba(255,255,255,.07)}
+.employers .wrap{position:relative}
+.employers h2{color:#fff;margin-bottom:14px}
+.employers .sub{font-size:1.15rem;color:#cfdcff;max-width:40ch}
+.employers .note{margin-top:22px;display:inline-block;padding:16px 20px;border-radius:16px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);font-weight:600;max-width:46ch}
+
+/* Footer */
+footer{padding:44px 0 36px;text-align:center}
+footer strong{display:block;font-size:1.4rem;color:var(--blue-ink);letter-spacing:-.02em}
+footer p{color:var(--muted);margin-top:4px}
+footer small{display:block;margin-top:20px;color:var(--muted)}
+
+@media(min-width:768px){
+  .hero{padding:80px 0 96px}
+  .cover-box{grid-template-columns:1fr 1.4fr;align-items:center;padding:32px}
+  .benefits{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+  .employers{padding:88px 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand" aria-hidden="true">
+      <svg viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#0b5fff"/><path d="M32 12a14 14 0 0 0-14 14c0 10 14 26 14 26s14-16 14-26A14 14 0 0 0 32 12z" fill="#fff"/><circle cx="32" cy="26" r="5.5" fill="#0b5fff"/></svg>
+      bursadakariyer.com
+    </div>
+    <h1>Bursada<span>Kariyer</span></h1>
+    <p class="slogan">Bursa'da iş aramanın en kolay yolu.</p>
+    <p class="lead">Bursa'daki iş arayanları ve işverenleri tek platformda buluşturuyoruz.</p>
+    <div class="soon"><span class="dot"></span>🚀 Çok yakında!</div>
+  </div>
+</header>
+
+<main>
+  <section class="cover" aria-label="İş ilanı alanları">
+    <div class="wrap">
+      <div class="cover-box">
+        <p>📍 Bursa'nın tüm ilçelerinden iş ilanları</p>
+        <div>
+          <p style="margin-bottom:10px">👷 İş alanları</p>
+          <ul class="chips">
+            <li>Üretim</li><li>Lojistik</li><li>Şoför</li><li>Depo</li><li>Tekstil</li><li>Hizmet</li><li>Ofis</li><li>ve daha fazlası</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seekers" aria-labelledby="ia">
+    <div class="wrap">
+      <h2 id="ia">BursadaKariyer ile:</h2>
+      <ul class="benefits">
+        <li><span class="ic">🔎</span>Sana uygun iş ilanlarını kolayca bul</li>
+        <li><span class="ic">📄</span>CV'nle online başvur</li>
+        <li><span class="ic">🏢</span>Bursa'daki firmaları keşfet</li>
+        <li><span class="ic">📱</span>İşverenlerle kolayca iletişime geç</li>
+        <li><span class="ic">🔔</span>Yeni iş ilanlarından anında haberdar ol</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="employers" aria-labelledby="iv">
+    <div class="wrap">
+      <h2 id="iv">İşveren misiniz?</h2>
+      <p class="sub">Firmanız için doğru adaya daha kolay ulaşın.</p>
+      <p class="note">BursadaKariyer'de ilan vermek için çok yakında burada olacağız.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>BursadaKariyer</strong>
+    <p>Bursa'da iş aramanın en kolay yolu.</p>
+    <small>© 2026 BursadaKariyer</small>
+  </div>
+</footer>
+
+</body>
+</html>
